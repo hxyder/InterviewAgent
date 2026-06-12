@@ -1,0 +1,41 @@
+:root {
+  --st-canvas: #fcf8ff;
+  --st-canvas-wash: #f7f5ff;
+  --st-surface: #ffffff;
+  --st-surface-soft: #fffdff;
+  --st-surface-muted: #f5f2fe;
+  --st-border: #e9e6f3;
+  --st-border-strong: #d7d2e5;
+
+  --st-primary: #4648d4;
+  --st-primary-strong: #2f2ebe;
+  --st-primary-soft: #e1e0ff;
+  --st-blue: #3d7bfd;
+  --st-blue-soft: #eef4ff;
+  --st-teal: #006c49;
+  --st-teal-soft: #e9fff5;
+  --st-success: #00714d;
+  --st-success-soft: #e7fbf1;
+  --st-warning: #d97706;
+  --st-warning-soft: #fff7ed;
+  --st-danger: #dc2626;
+  --st-danger-soft: #fef2f2;
+
+  --st-ink: #1b1b23;
+  --st-muted: #5f6070;
+  --st-subtle: #8a8798;
+
+  --st-radius-sm: 8px;
+  --st-radius-md: 12px;
+  --st-radius-lg: 14px;
+  --st-shadow-card: 0 1px 2px rgba(27, 27, 35, 0.035), 0 6px 16px rgba(27, 27, 35, 0.045);
+  --st-shadow-float: 0 18px 44px rgba(27, 27, 35, 0.12);
+
+  --st-space-1: 4px;
+  --st-space-2: 8px;
+  --st-space-3: 12px;
+  --st-space-4: 16px;
+  --st-space-5: 20px;
+  --st-space-6: 24px;
+  --st-space-8: 32px;
+}

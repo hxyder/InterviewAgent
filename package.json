@@ -1,0 +1,27 @@
+{
+  "name": "shadowtwin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first interview copilot with Tauri, Svelte, Python workers, DeepSeek, ASR, and source-labeled transcripts.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-shadowtwin.ps1",
+    "dev:desktop": "pnpm --filter @shadowtwin/desktop dev",
+    "dev:worker": "uv --directory services/python-worker run uvicorn shadowtwin_worker.api:app --reload --host 0.0.0.0 --port 8765",
+    "tauri:dev": "pnpm --filter @shadowtwin/desktop tauri dev",
+    "build": "pnpm --filter @shadowtwin/shared-types build && pnpm --filter @shadowtwin/desktop build",
+    "build:worker": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-worker-sidecar.ps1",
+    "check": "pnpm --filter @shadowtwin/shared-types build && pnpm --filter @shadowtwin/desktop check",
+    "test": "pnpm run test:worker",
+    "test:worker": "uv --directory services/python-worker run pytest",
+    "sync:worker": "uv --directory services/python-worker sync --extra dev",
+    "sync:worker-audio": "uv --directory services/python-worker sync --extra dev --extra audio",
+    "build:worker:cpu": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-worker-sidecar.ps1 -CpuOnly",
+    "tauri:build": "pnpm --filter @shadowtwin/desktop tauri build"
+  },
+  "engines": {
+    "node": ">=22",
+    "pnpm": ">=10"
+  }
+}
